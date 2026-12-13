@@ -1,0 +1,10 @@
+/build/
+/Makefile
+/cmake-build-*/
+/tests/
+*.o
+*.so
+*.log
+dump_*.glsl
+docs/
+.gitignore
